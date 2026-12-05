@@ -1,0 +1,21 @@
+{
+  "Name": "Raw data-Stacked autoencoders as new models for an accurate Alzheimer's disease classification support using resting-state EEG and MRI measurements",
+  "BIDSVersion": "1.10.0",
+  "DatasetType": "raw",
+  "License": "CC-BY-4.0",
+  "Authors": [
+    "Giuseppe Noce"
+  ],
+  "SourceDatasets": [
+    {
+      "DOI": "10.17632/xpx7x9zh4w.1",
+      "URL": "https://data.mendeley.com/datasets/xpx7x9zh4w/1"
+    }
+  ],
+  "ReferencesAndLinks": [
+    "https://doi.org/10.1016/j.clinph.2020.09.015",
+    "https://data.mendeley.com/datasets/xpx7x9zh4w/1"
+  ],
+  "Version": "1.0.1",
+  "HowToAcknowledge": "Please cite the original data release and associated publication listed in SourceDatasets and ReferencesAndLinks."
+}
