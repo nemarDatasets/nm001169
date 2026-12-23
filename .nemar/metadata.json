@@ -2,8 +2,8 @@
   "version": "2.0",
   "pipeline_stage": "validated",
   "title": "Raw data-Stacked autoencoders as new models for an accurate Alzheimer's disease classification support using resting-state EEG and MRI measurements",
-  "description": "Eyes-closed resting-state EEG recordings from 10 subject labels, released by the IRCCS SDN unit (SYNLAB SDN) and converted to BIDS. The recordings contain 19 EEG channels (10-20 system), 2 EOG and 1 ECG channel at 128 Hz, totalling about 0.9 hours. The data originate from a study on stacked autoencoders for supporting Alzheimer's disease classification using resting-state EEG and MRI. The MRI data are not included.",
-  "methods_description": "Eyes-closed resting-state EEG recorded with 19 channels in the 10-20 system plus 2 EOG and 1 ECG channels, deposited at 128 Hz as EDF files. Signal data were not filtered, resampled or re-referenced during BIDS conversion, and EDF header identifying fields were anonymised.",
+  "description": "Eyes-closed resting-state EEG recordings from 10 subject labels released by the IRCCS SDN unit (SYNLAB SDN), converted to BIDS. The recordings (about 0.9 hours in total) contain 19 EEG channels in the 10-20 system plus EOG and ECG, deposited at 128 Hz. The data are the raw data of a study on stacked autoencoders for supporting Alzheimer's disease classification from resting-state EEG and MRI measurements. The MRI data and the patient/control labels are not included.",
+  "methods_description": "Eyes-closed resting-state EEG recorded with 22 channels per recording (19 EEG in the 10-20 system, 2 EOG, 1 ECG) and deposited at 128 Hz as EDF files. Signal data were not filtered, resampled or re-referenced during BIDS conversion, and EDF header date, patient and recording fields were anonymised.",
   "license": "CC-BY-4.0",
   "dataset_type": "raw",
   "authors": {
@@ -42,7 +42,7 @@
     {
       "identifier": "10.1016/j.clinph.2020.09.015",
       "identifier_type": "DOI",
-      "relation_type": "IsDescribedBy"
+      "relation_type": "References"
     },
     {
       "identifier": "https://github.com/nemarDatasets/nm001169",
@@ -71,5 +71,5 @@
     ".tsv",
     ".yml"
   ],
-  "source_hash": "9f041c463eff74345ca9f80983780d7b9f7fc9103c2ce1d360119024729487ee"
+  "source_hash": "e383eed0cbd405889fa80e251ad55f492e5a097b3abf57fa9b477b6d2c199456"
 }
