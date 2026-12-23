@@ -1,10 +1,10 @@
 {
-  "TaskName": "sdn",
+  "TaskName": "rest",
   "Manufacturer": "n/a",
   "PowerLineFrequency": "n/a",
   "SamplingFrequency": 128.0,
   "SoftwareFilters": "n/a",
-  "RecordingDuration": 332.9921875,
+  "RecordingDuration": 296.9921875,
   "RecordingType": "continuous",
   "EEGReference": "n/a",
   "EEGGround": "n/a",
@@ -14,5 +14,6 @@
   "ECGChannelCount": 1,
   "EMGChannelCount": 0,
   "MiscChannelCount": 0,
-  "TriggerChannelCount": 0
+  "TriggerChannelCount": 0,
+  "TaskDescription": "Eyes-closed resting state (Ferri et al. 2021)"
 }

@@ -1,5 +1,5 @@
 {
-  "TaskName": "sdn",
+  "TaskName": "rest",
   "Manufacturer": "n/a",
   "PowerLineFrequency": "n/a",
   "SamplingFrequency": 128.0,
@@ -14,5 +14,6 @@
   "ECGChannelCount": 1,
   "EMGChannelCount": 0,
   "MiscChannelCount": 0,
-  "TriggerChannelCount": 0
+  "TriggerChannelCount": 0,
+  "TaskDescription": "Eyes-closed resting state (Ferri et al. 2021)"
 }

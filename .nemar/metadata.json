@@ -43,8 +43,8 @@
     ".tsv",
     ".yml"
   ],
-  "description": "Raw resting-state EEG recordings from 10 subjects, converted to BIDS from a Mendeley Data release by the SYNLAB SDN unit. The recordings, in EDF format sampled at 128 Hz, support research on Alzheimer's disease classification with stacked autoencoders applied to EEG and MRI measurements. The signals are unmodified; only header identifiers were anonymised.",
-  "methods_description": "Resting-state EEG recordings stored as EDF files with a sampling frequency of 128 Hz. Files were copied unmodified into BIDS, with only the header date, patient and recording fields anonymised.",
+  "description": "Resting-state EEG recordings from 10 subjects, converted to BIDS from a Mendeley Data release by the SYNLAB SDN unit. The recordings, in EDF format sampled at 128 Hz, support research on Alzheimer's disease classification with stacked autoencoders applied to EEG and MRI measurements. The signal data were not changed during conversion; only header identifiers were anonymised.",
+  "methods_description": "Eyes-closed resting-state EEG recordings stored as EDF files with a sampling frequency of 128 Hz. The signal data were not changed during conversion; the header date, patient and recording fields were anonymised.",
   "keywords": [
     {
       "term": "EEG"
