@@ -11,10 +11,19 @@ All 10 upstream files (`SDN_001.edf` to `SDN_017.edf`, with gaps in the numberin
 ## Recordings
 
 - Task: `task-rest`. The article reports that participants stayed relaxed with eyes closed
-- Channels: 19 EEG (10-20 system), 2 EOG and 1 ECG
+- Channels: 22 channels per recording (19 EEG in the 10-20 system, 2 EOG, 1 ECG)
 - Deposited sampling rate: 128 Hz. The article reports recording rates of 128 to 1024 Hz across clinical units and offline band-pass filtering, down-sampling to 128 Hz and re-referencing for its analysis. The record does not say whether these files were processed before release
 - No event files are provided
 - The record does not say which subjects are patients or controls; `participants.tsv` lists labels only
+
+## File layout
+
+```text
+dataset_description.json, participants.tsv, participants.json, README.md, CHANGES, LICENSE
+sub-<label>/sub-<label>_scans.tsv
+sub-<label>/eeg/sub-<label>_task-rest_eeg.edf, _eeg.json, _channels.tsv
+derivatives/neuralreport/   automated quality-control report
+```
 
 ## Conversion
 
