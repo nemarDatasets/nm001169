@@ -4,6 +4,7 @@
   "DatasetType": "raw",
   "License": "CC-BY-4.0",
   "Authors": [
+    "Direzione Scientifica SDN",
     "Giuseppe Noce"
   ],
   "SourceDatasets": [
@@ -17,6 +18,6 @@
     "https://doi.org/10.1016/j.clinph.2020.09.015",
     "https://data.mendeley.com/datasets/xpx7x9zh4w/1"
   ],
-  "Version": "1.0.2",
+  "Version": "1.0.3",
   "HowToAcknowledge": "Please cite the original data release and associated publication listed in SourceDatasets and ReferencesAndLinks."
 }

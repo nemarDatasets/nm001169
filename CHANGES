@@ -1,3 +1,6 @@
+1.0.3	2026-12-25
+  - Updated Authors in dataset_description.json and README.md Source attribution to include the DataCite registry creator (Direzione Scientifica SDN) alongside Giuseppe Noce.
+
 1.0.2	2026-12-23
   - Renamed the task label from sdn (the source unit name) to rest.
   - Rewrote the README with source, recording and ethics information; added the LICENSE file.

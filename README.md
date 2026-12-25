@@ -4,7 +4,7 @@ Eyes-closed resting-state EEG recordings released by the IRCCS SDN unit, convert
 
 ## Source
 
-Giuseppe Noce. Mendeley Data, Version 1. https://doi.org/10.17632/xpx7x9zh4w.1 (CC-BY-4.0), https://data.mendeley.com/datasets/xpx7x9zh4w/1. The record's full description is "Raw data of the research work (unit SYNLAB SDN)". It links the article Ferri et al. (2021), Clinical Neurophysiology 132:232-245, https://doi.org/10.1016/j.clinph.2020.09.015.
+Direzione Scientifica SDN (individual contributor listed on the Mendeley Data page: Giuseppe Noce). Mendeley Data, Version 1. https://doi.org/10.17632/xpx7x9zh4w.1 (CC-BY-4.0), https://data.mendeley.com/datasets/xpx7x9zh4w/1. The record's full description is "Raw data of the research work (unit SYNLAB SDN)". It links the article Ferri et al. (2021), Clinical Neurophysiology 132:232-245, https://doi.org/10.1016/j.clinph.2020.09.015.
 
 All 10 upstream files (`SDN_001.edf` to `SDN_017.edf`, with gaps in the numbering) were converted, one per subject label. The MRI measurements named in the title are not part of the upstream record or of this dataset.
 
