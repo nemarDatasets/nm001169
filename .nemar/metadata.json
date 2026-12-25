@@ -6,9 +6,10 @@
   "methods_description": "Eyes-closed resting-state EEG recorded with 22 channels per recording (19 EEG in the 10-20 system, 2 EOG, 1 ECG) and deposited at 128 Hz as EDF files. Signal data were not filtered, resampled or re-referenced during BIDS conversion, and EDF header date, patient and recording fields were anonymised.",
   "license": "CC-BY-4.0",
   "dataset_type": "raw",
-  "authors": {
-    "Giuseppe Noce": {}
-  },
+  "authors": [
+    "Direzione Scientifica SDN",
+    "Giuseppe Noce"
+  ],
   "keywords": [
     {
       "term": "EEG"
