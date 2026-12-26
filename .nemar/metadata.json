@@ -2,14 +2,10 @@
   "version": "2.0",
   "pipeline_stage": "validated",
   "title": "Raw data-Stacked autoencoders as new models for an accurate Alzheimer's disease classification support using resting-state EEG and MRI measurements",
-  "description": "Eyes-closed resting-state EEG recordings from 10 subject labels released by the IRCCS SDN unit (SYNLAB SDN), converted to BIDS. The recordings (about 0.9 hours in total) contain 19 EEG channels in the 10-20 system plus EOG and ECG, deposited at 128 Hz. The data are the raw data of a study on stacked autoencoders for supporting Alzheimer's disease classification from resting-state EEG and MRI measurements. The MRI data and the patient/control labels are not included.",
-  "methods_description": "Eyes-closed resting-state EEG recorded with 22 channels per recording (19 EEG in the 10-20 system, 2 EOG, 1 ECG) and deposited at 128 Hz as EDF files. Signal data were not filtered, resampled or re-referenced during BIDS conversion, and EDF header date, patient and recording fields were anonymised.",
+  "description": "Eyes-closed resting-state EEG recordings from 10 subject labels, released by the IRCCS SDN unit and converted to BIDS. The recordings (19 EEG channels in the 10-20 system, 2 EOG, 1 ECG, 128 Hz) come from a study on stacked autoencoders for supporting Alzheimer's disease classification. The MRI measurements named in the original title are not included.",
+  "methods_description": "Eyes-closed resting-state EEG was recorded with 22 channels per recording (19 EEG in the 10-20 system, 2 EOG, 1 ECG) and deposited at 128 Hz in EDF format. Signals were not filtered, resampled or re-referenced during BIDS conversion, and EDF header date, patient and recording fields were anonymised.",
   "license": "CC-BY-4.0",
   "dataset_type": "raw",
-  "authors": [
-    "Direzione Scientifica SDN",
-    "Giuseppe Noce"
-  ],
   "keywords": [
     {
       "term": "EEG"
@@ -23,15 +19,10 @@
       "value_uri": "http://id.nlm.nih.gov/mesh/D000544"
     },
     {
-      "term": "Electroencephalography",
-      "subject_scheme": "MeSH",
-      "value_uri": "http://id.nlm.nih.gov/mesh/D004569"
+      "term": "autoencoders"
     },
     {
-      "term": "stacked autoencoders"
-    },
-    {
-      "term": "deep learning"
+      "term": "classification"
     }
   ],
   "related_identifiers": [
@@ -43,7 +34,7 @@
     {
       "identifier": "10.1016/j.clinph.2020.09.015",
       "identifier_type": "DOI",
-      "relation_type": "References"
+      "relation_type": "IsDescribedBy"
     },
     {
       "identifier": "https://github.com/nemarDatasets/nm001169",
@@ -62,7 +53,7 @@
     "eeg"
   ],
   "sizes": [
-    "17.04 MB (12 files)"
+    "16.93 MB (11 files)"
   ],
   "formats": [
     ".edf",
@@ -72,5 +63,9 @@
     ".tsv",
     ".yml"
   ],
-  "source_hash": "e383eed0cbd405889fa80e251ad55f492e5a097b3abf57fa9b477b6d2c199456"
+  "authors": {
+    "Direzione Scientifica SDN": {},
+    "Giuseppe Noce": {}
+  },
+  "source_hash": "8bc7ca0eabe4d35a6bc4e137fd9aa0457987d28f8754479f2a7d4917d6b3690d"
 }
