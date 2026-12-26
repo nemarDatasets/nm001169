@@ -19,5 +19,6 @@
     "https://data.mendeley.com/datasets/xpx7x9zh4w/1"
   ],
   "Version": "1.0.3",
-  "HowToAcknowledge": "Please cite the original data release and associated publication listed in SourceDatasets and ReferencesAndLinks."
+  "HowToAcknowledge": "Please cite the original data release and associated publication listed in SourceDatasets and ReferencesAndLinks.",
+  "DatasetDOI": "10.82901/nemar.nm001169"
 }
