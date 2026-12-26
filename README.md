@@ -1,3 +1,5 @@
+[![DOI](https://img.shields.io/badge/DOI-10.82901%2Fnemar.nm001169-blue)](https://doi.org/10.82901/nemar.nm001169)
+
 # Raw data-Stacked autoencoders as new models for an accurate Alzheimer's disease classification support using resting-state EEG and MRI measurements
 
 Eyes-closed resting-state EEG recordings released by the IRCCS SDN unit, converted to BIDS: 10 subject labels, 10 EDF recordings, about 0.9 hours in total (from the file headers).
